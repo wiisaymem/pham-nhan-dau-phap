@@ -55,9 +55,11 @@ Sao tối đa5: 1 Luyện Khí /2 Trúc Cơ /3 Kết Đan /4 Nguyên Anh /5 Hóa
 
 ## 5. Hướng mỹ thuật và trạng thái
 
-Theo chỉ thị mới nhất, bỏ chân dung anime pixel tự vẽ; dùng ảnh nhân vật donghua có đối chiếu. Ảnh ở assets, không gọi CDN lúc chơi. Khung, HUD, nền mã và VFX tiếp tục tự viết. Đỏ viền đỏ-vàng, ngọc góc, sao viền, shimmer/hào quang; Vàng ánh kim nhẹ không particle; Tím/Xanh/Trắng giảm trang trí. #art minh họa5 sao không sửa save.
+Chỉ thị mới nhất: ảnh nửa người đầy đủ từ ngực/bụng/hông lên đầu, có trang phục/tay và NỀN ẢNH GỐC. Không phóng riêng mặt, không ghép đầu lên nền màu hoặc nền vẽ. Ảnh chuẩn360×492, phủ ô300×410 cùng tỷ lệ, không xóa nền. Khung, sao, ngọc, HUD, VFX tự viết; code nền chỉ còn trang trí ngoài ảnh. Đỏ lấp lánh/hào quang/shimmer riêng, Vàng nhẹ hơn và không sao bay, các bậc dưới giảm dần. #art minh họa5 sao không đổi save.
 
-Hiện đã nhập đủ 6 ảnh ưu tiên: Hàn Lập, Nam Cung Uyển, Ngân Nguyệt, hai Niên Thiếu và Đại Diễn Thần Quân. Ảnh Đại Diễn là ảnh do Boba tạo theo hướng thiết kế đã duyệt (không phải ảnh phim), đã nhận từ chủ. Các ảnh khác chưa quét theo checkpoint duyệt nhóm ưu tiên; ô chưa có ảnh ghi rõ đang chờ, KHÔNG dùng người khác hay chân dung vẽ code thay thế. Chưa thể coi art47 hoàn tất.
+Bốn nguồn mới đã nhập: Hàn Lập trưởng thành (poster 3D có toàn thân), Nam Cung Uyển trưởng thành (cảnh3D tới eo), bản thiếu nữ (poster3D có tay), Đại Diễn Thần Quân (ảnh Boba tạo theo hướng thiết kế đã duyệt, không phải ảnh phim). Hàn Lập Niên Thiếu và Ngân Nguyệt đang chờ mở rộng ảnh gốc cho đủ thân. Hai file mở rộng đầu tiên nhận được bị khác gương mặt nên đã báo làm lại, CHƯA gắn. Tạm hiện thông báo chờ thay vì ảnh cắt đầu. Các file đầu/vai cũ còn trong lịch sử/assets để đối chiếu, không là nguồn hiển thị chính.
+
+Chưa quét41 ảnh còn lại trước checkpoint duyệt6 mẫu mới. Không tuyên bố art47 hoàn tất. Khi nhận bản mở rộng đúng nhận diện sẽ ghi rõ “ảnh phim gốc do Boba mở rộng phần thân và nền”, không gán là ảnh nguyên bản. Canvas trong suốt toàn khung xử lý lỗi compositor làm ảnh tĩnh đen trong browser kiểm thử; không vẽ che chân dung.
 
 ## 6. Nguồn nghiên cứu và phân biệt sáng tạo
 
@@ -119,59 +121,59 @@ Trong bảng, cột tên theo nguồn chỉ xác nhận tên năng lực/chiêu 
 |46|Hàn Lập - Niên Thiếu|Tím|Mộc|Thất Huyền Môn, Thần Thủ Cốc; Luyện Khí giai đoạn Trường Xuân Công|Trường Xuân Công, y dược và độc giai đoạn đầu|Trường Xuân Công / Dược Độc Thần Thủ / Thanh Dược Hồi Nguyên / Dược Tâm Kháng Độc|Trường Xuân Công|https://rmji.wiki/vi/characters/han-li/|
 |47|Nam Cung Uyển - Niên Thiếu|Tím|Mộc|Yểm Nguyệt Tông; biến thể tuổi trẻ do game thiết kế; Không phải dòng thời gian canon riêng; chỉ là ngoại hình trẻ|Tuổi trẻ gợi Tố Nữ Luân Hồi Công; bộ hỗ trợ tự thiết kế|Nguyệt Hoa Sơ Chiếu / Linh Hoa Hộ Tâm / Trăng Non Dưỡng Linh / Thanh Tâm|Không: cả 4 tên tự thiết kế|https://rmji.wiki/vi/characters/nangong-wan/|
 
-## 8. Nguồn từng chân dung
+## 8. Nguồn từng chân dung đang hiển thị
 
-|Thẻ|File nội bộ|Nguồn ảnh; xử lý|
+|Thẻ|File nội bộ đang dùng|Nguồn và xử lý|
 |---|---|---|
-|Hàn Lập|assets/han-lap.webp.webp|https://map.selfmate.cn/people/hanli/ — https://map.selfmate.cn/assets/hanli-BgdExXqV.webp|
-|Nam Cung Uyển|assets/nam-cung-uyen.webp.webp|https://map.selfmate.cn/people/nangongwan/ — https://map.selfmate.cn/assets/nangongwan-KdMpbWTT.webp|
-|Ngân Nguyệt|assets/ngan-nguyet.webp.webp|https://map.selfmate.cn/people/yinyue/ — https://map.selfmate.cn/assets/yinyue-ClOYslTs.webp|
-|Tử Linh|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Viên Dao|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Mặc Đại Phu|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Trương Thiết|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Lý Hoa Nguyên|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Đại Diễn Thần Quân|assets/dai-dien-than-quan.jpg|ảnh do Boba tạo theo hướng thiết kế đã duyệt (không phải ảnh phim); cắt/nén JPEG360×492, file chủ gửi.|
-|Đề Hồn Thú|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Thực Kim Trùng|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Lệ Phi Vũ|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Mặc Thải Hoàn|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Trần Xảo Thiến|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Đổng Huyên Nhi|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Hồng Phất|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Lôi Vạn Hạc|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Lệnh Hồ Lão Tổ|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Hướng Chi Lễ|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Tân Như Âm|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Tề Vân Tiêu|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Hạm Vân Chi|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Vương Thiền|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Yến Như Yên|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Cực Âm Tổ Sư|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Huyền Cốt Thượng Nhân|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Man Hồ Tử|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Ô Sửu|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Lăng Ngọc Linh|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Nghiên Lệ|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Văn Tư Nguyệt|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Mai Ngưng|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Mộ Phái Linh|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Trình Thiên Khôn|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Lữ Lạc|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Ngụy Vô Nhai|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Long Hàm|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Phượng Băng|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Băng Phượng|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Bảo Hoa|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Thanh Nguyên Tử|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Giải Đạo Nhân|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Kim Quang Thượng Nhân|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Dư Tử Đồng|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Vạn Tiểu Sơn|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Hàn Lập - Niên Thiếu|assets/han-lap-nien-thieu.png|https://rmji.fandom.com/wiki/Han_Li/Appearance — ảnh có nhãn Han Li - As a Child: https://static.wikia.nocookie.net/rmji/images/e/e4/Han-li-child.png/revision/latest/scale-to-width-down/185?cb=20200701134439|
-|Nam Cung Uyển - Niên Thiếu|assets/nam-cung-uyen-nien-thieu.jpg|https://yule.360.com/detail/5134138 — bài về diện mạo thiếu nữ do Luân Hồi Tố Nữ Công, ngày trang hiển thị 2026-08-04; ảnh https://p0.qhimg.com/t11508c75c8ffd5d644a6918a05.jpg|
+|Hàn Lập|assets/han-lap-half-body.jpg|https://map.selfmate.cn/people/hanli/ — poster 3D có thân và tay: https://map.selfmate.cn/assets/hanli-2-C-BQ6klD.webp|
+|Nam Cung Uyển|assets/nam-cung-uyen-half-body.jpg|https://rmji.fandom.com/wiki/Nangong_Wan — gallery 3D TV Series: https://static.wikia.nocookie.net/rmji/images/c/cb/Nangong-wan-3d-tv-02.png/revision/latest?cb=20200825020653|
+|Ngân Nguyệt|Chưa gắn ảnh đủ thân|Ảnh mặt gốc https://map.selfmate.cn/assets/yinyue-ClOYslTs.webp chỉ làm tham chiếu; chờ ảnh mở rộng giữ nguyên nhận diện, chưa gắn bản khác mặt.|
+|Tử Linh|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Viên Dao|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Mặc Đại Phu|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Trương Thiết|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Lý Hoa Nguyên|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Đại Diễn Thần Quân|assets/dai-dien-than-quan-half-body.jpg|ảnh do Boba tạo theo hướng thiết kế đã duyệt (không phải ảnh phim), xuất lại từ file gốc để giữ thân/tay/nền|
+|Đề Hồn Thú|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Thực Kim Trùng|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Lệ Phi Vũ|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Mặc Thải Hoàn|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Trần Xảo Thiến|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Đổng Huyên Nhi|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Hồng Phất|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Lôi Vạn Hạc|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Lệnh Hồ Lão Tổ|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Hướng Chi Lễ|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Tân Như Âm|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Tề Vân Tiêu|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Hạm Vân Chi|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Vương Thiền|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Yến Như Yên|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Cực Âm Tổ Sư|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Huyền Cốt Thượng Nhân|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Man Hồ Tử|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Ô Sửu|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Lăng Ngọc Linh|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Nghiên Lệ|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Văn Tư Nguyệt|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Mai Ngưng|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Mộ Phái Linh|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Trình Thiên Khôn|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Lữ Lạc|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Ngụy Vô Nhai|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Long Hàm|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Phượng Băng|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Băng Phượng|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Bảo Hoa|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Thanh Nguyên Tử|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Giải Đạo Nhân|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Kim Quang Thượng Nhân|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Dư Tử Đồng|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Vạn Tiểu Sơn|Chưa gắn ảnh đủ thân|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
+|Hàn Lập - Niên Thiếu|Chưa gắn ảnh đủ thân|Ảnh mặt gốc https://rmji.fandom.com/wiki/Han_Li/Appearance chỉ làm tham chiếu; chờ ảnh mở rộng giữ nguyên nhận diện, chưa gắn bản khác mặt.|
+|Nam Cung Uyển - Niên Thiếu|assets/nam-cung-uyen-nien-thieu-half-body.jpg|https://map.selfmate.cn/people/nangongwan/ — poster thiếu nữ có thân/tay: https://map.selfmate.cn/assets/nangongwan-0-ta2jBuj2.webp|
 
-Đại Diễn Thần Quân JPEG360×492, 65KB, từ file đã duyệt. Ảnh map240×240 WebP giữ nén gốc, crop tâm trong Canvas. Hàn Lập niên thiếu185×268 PNG tái xuất ảnh nguồn do downloader từ chối; Nam Cung Uyển niên thiếu cắt trung tâm300×400 JPEG. Không sử dụng ảnh nguồn như tranh tự sáng tác. Ảnh chỉ chân dung cắt, chưa phải tất cả nửa người; giới hạn này phải được duyệt hoặc thay nguồn tốt hơn.
+Bốn ảnh hoạt động mới đều JPEG360×492,24–75KB, giữ nguồn nền, xuất tỷ lệ ô thẻ. Không dùng cách crop tâm phóng mặt cũ. Poster có chữ/logo nguồn được giữ, không coi là hình tự sáng tác. Hai ảnh mở rộng chưa chốt không có trong mapping PHOTO.
 
 ## 9. Tài nguyên repo được phép đọc
 
@@ -179,9 +181,13 @@ Trong bảng, cột tên theo nguồn chỉ xác nhận tên năng lực/chiêu 
 
 ## 10. Save và kiểm thử
 
-localStorage key pn-dau-phap-v1. Tự ghi sau trận, nâng cấp, chỉnh đội, triệu hồi và nhận quà. Save cũ 11 thẻ được mở rộng mảng47 mà giữ tiến độ; không reset mất save. Dữ liệu chỉ thiết bị/trình duyệt, chưa cloud/account.
+localStorage key pn-dau-phap-v1. Ghi sau trận, nâng cấp, đội hình, triệu hồi/quà. Save cũ mở rộng47 bản ghi và nhận hai thẻ tuổi trẻ nhưng giữ đội đang chọn. Chỉ lưu thiết bị, chưa cloud/account.
 
-Kiểm thử cục bộ browser desktop1366×633 (02/12/2026): QA seeded hoàn thành16 ải, dùng47/47 tuyệt kỹ, 3 lần đột phá bằng tài nguyên chiến dịch; fixture kiểm summon10/trừ1000, không tiêu âm, cap5 sao, mở nội tại, localStorage ghi/đọc. Chạy QA cô lập và phục hồi save ban đầu. QA gọi logic thật nhiều lượt trong browser nhưng không thay cho kiểm duyệt hình ảnh hoặc chạy thao tác chậm mọi trận. Kiểm tra canvasInitialization chỉ xác nhận canvas tạo được, KHÔNG khẳng định đủ ảnh. Bản core11 cũ đã kiểm trên Pages; bản47, kiểm reload thật, điện thoại và toàn bộ màn hình đang tiếp tục, chưa xác nhận hoàn tất.
+02/12/2026: bản Pages47 chạy QA trong viewport browser390×844 PASS16 ải/47 tuyệt kỹ; home/map/team/collection/summon/detail/battle không tràn trang,47 ô sưu tập,3 nút nâng cấp trong detail, không nút chiêu/AUTO trong trận. Đây là viewport điện thoại trong browser desktop, chưa phải thiết bị cảm ứng vật lý. Đã chơi trận thật tớiải3 với5 thẻ và nhận Tử Linh. Đội6/reload thật sẽ kiểm tiếp.
+
+Bản cục bộ mới1366×633 sau sửa AI và Khí Thế: PASS16 ải,47 tuyệt kỹ,2 đột phá bằng tài nguyên chiến dịch. Fixture bổ sung141 lần dùng kỹ năng (K1/K2/tuyệt kỹ của47 thẻ) đều tạo thay đổi trạng thái; kiểm riêng đánh cột đúng3 cột, giải cả suy nhược, khắc hệ+25%, miễn khống chế có khóa sao, boss Mặc triệu hồi/hút máu. Sửa tích Khí Thế mỗi hành động tấn công một nhịp, không nạp theo từng mục tiêu AOE; tuyệt kỹ không tự nạp lại từ chính sát thương. Đây là fixture cô lập, không khẳng định đã xem chậm mọi hiệu ứng hoặc đủ ảnh.
+
+QA kiểm summon10/trừ1000, không tiêu âm, cap5, nội tại, localStorage ghi/đọc; phục hồi save trước QA. canvasInitialization chỉ xác nhận tạo canvas, không xác nhận ảnh. allSkillEffects là kiểm hiệu ứng trạng thái, không thay cho kiểm chi tiết mọi nội tại/độ đẹp VFX. Save reload thật và kiểm ảnh/màn hình bản cuối còn tiếp tục.
 
 ## 11. Giai đoạn và lát sau
 
