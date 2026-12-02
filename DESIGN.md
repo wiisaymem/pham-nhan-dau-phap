@@ -57,7 +57,7 @@ Sao tối đa5: 1 Luyện Khí /2 Trúc Cơ /3 Kết Đan /4 Nguyên Anh /5 Hóa
 
 Theo chỉ thị mới nhất, bỏ chân dung anime pixel tự vẽ; dùng ảnh nhân vật donghua có đối chiếu. Ảnh ở assets, không gọi CDN lúc chơi. Khung, HUD, nền mã và VFX tiếp tục tự viết. Đỏ viền đỏ-vàng, ngọc góc, sao viền, shimmer/hào quang; Vàng ánh kim nhẹ không particle; Tím/Xanh/Trắng giảm trang trí. #art minh họa5 sao không sửa save.
 
-Hiện mới nhập 5 ảnh ưu tiên: Hàn Lập, Nam Cung Uyển, Ngân Nguyệt và hai Niên Thiếu. Đại Diễn Thần Quân chưa tìm được ảnh xác minh: đang chờ ảnh tạo do chủ cung cấp. Các ảnh khác chưa quét theo checkpoint duyệt nhóm ưu tiên; ô chưa có ảnh ghi rõ đang chờ, KHÔNG dùng người khác hay chân dung vẽ code thay thế. Chưa thể coi art47 hoàn tất.
+Hiện đã nhập đủ 6 ảnh ưu tiên: Hàn Lập, Nam Cung Uyển, Ngân Nguyệt, hai Niên Thiếu và Đại Diễn Thần Quân. Ảnh Đại Diễn là ảnh do Boba tạo theo hướng thiết kế đã duyệt (không phải ảnh phim), đã nhận từ chủ. Các ảnh khác chưa quét theo checkpoint duyệt nhóm ưu tiên; ô chưa có ảnh ghi rõ đang chờ, KHÔNG dùng người khác hay chân dung vẽ code thay thế. Chưa thể coi art47 hoàn tất.
 
 ## 6. Nguồn nghiên cứu và phân biệt sáng tạo
 
@@ -131,7 +131,7 @@ Trong bảng, cột tên theo nguồn chỉ xác nhận tên năng lực/chiêu 
 |Mặc Đại Phu|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
 |Trương Thiết|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
 |Lý Hoa Nguyên|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
-|Đại Diễn Thần Quân|Chưa nhập|Chưa có ảnh xác minh; chờ file tạo bổ sung.|
+|Đại Diễn Thần Quân|assets/dai-dien-than-quan.jpg|ảnh do Boba tạo theo hướng thiết kế đã duyệt (không phải ảnh phim); cắt/nén JPEG360×492, file chủ gửi.|
 |Đề Hồn Thú|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
 |Thực Kim Trùng|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
 |Lệ Phi Vũ|Chưa nhập|Chờ checkpoint duyệt nhóm ưu tiên trước khi quét ảnh.|
@@ -171,7 +171,7 @@ Trong bảng, cột tên theo nguồn chỉ xác nhận tên năng lực/chiêu 
 |Hàn Lập - Niên Thiếu|assets/han-lap-nien-thieu.png|https://rmji.fandom.com/wiki/Han_Li/Appearance — ảnh có nhãn Han Li - As a Child: https://static.wikia.nocookie.net/rmji/images/e/e4/Han-li-child.png/revision/latest/scale-to-width-down/185?cb=20200701134439|
 |Nam Cung Uyển - Niên Thiếu|assets/nam-cung-uyen-nien-thieu.jpg|https://yule.360.com/detail/5134138 — bài về diện mạo thiếu nữ do Luân Hồi Tố Nữ Công, ngày trang hiển thị 2026-08-04; ảnh https://p0.qhimg.com/t11508c75c8ffd5d644a6918a05.jpg|
 
-Ảnh map240×240 WebP giữ nén gốc, crop tâm trong Canvas. Hàn Lập niên thiếu185×268 PNG tái xuất ảnh nguồn do downloader từ chối; Nam Cung Uyển niên thiếu cắt trung tâm300×400 JPEG. Không sử dụng ảnh nguồn như tranh tự sáng tác. Ảnh chỉ chân dung cắt, chưa phải tất cả nửa người; giới hạn này phải được duyệt hoặc thay nguồn tốt hơn.
+Đại Diễn Thần Quân JPEG360×492, 65KB, từ file đã duyệt. Ảnh map240×240 WebP giữ nén gốc, crop tâm trong Canvas. Hàn Lập niên thiếu185×268 PNG tái xuất ảnh nguồn do downloader từ chối; Nam Cung Uyển niên thiếu cắt trung tâm300×400 JPEG. Không sử dụng ảnh nguồn như tranh tự sáng tác. Ảnh chỉ chân dung cắt, chưa phải tất cả nửa người; giới hạn này phải được duyệt hoặc thay nguồn tốt hơn.
 
 ## 9. Tài nguyên repo được phép đọc
 
