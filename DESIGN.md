@@ -11,7 +11,7 @@ Cập nhật 02/12/2026. Web tĩnh HTML/CSS/JavaScript, không build, không má
 
 ## 2. Vòng chiến đấu
 
-Đội tối đa 6 thẻ đã sở hữu. Tân thủ khởi đầu 4 thẻ rồi bổ sung dần. Thân pháp sắp thứ tự ra chiêu. Đánh thường hồi 18 Linh Khí; kỹ năng tốn 18, tối đa 60. Khí Thế tối đa 100, tích khi tấn công/chịu đòn, đầy tự dùng tuyệt kỹ. AI ưu tiên khắc hệ và mục tiêu yếu, hồi máu khi đồng minh thấp máu, dùng khống chế/buff theo trạng thái. Có tốc độ x1/x2 và âm thanh Web Audio khởi tạo bởi thao tác người chơi. Không chọn chiêu tay trong trận.
+Đội tối đa 6 thẻ đã sở hữu. Tân thủ khởi đầu 4 thẻ rồi bổ sung dần. Thân pháp sắp thứ tự ra chiêu. Đánh thường hồi 18 Linh Khí; kỹ năng tốn 18, tối đa 60. Khí Thế tối đa 100, tích khi tấn công/chịu đòn, đầy tự dùng tuyệt kỹ. AI ưu tiên khắc hệ và mục tiêu yếu, hồi máu khi đồng minh thấp máu, dùng khống chế/buff theo trạng thái. Có tốc độ x1/x2/x3 và âm thanh Web Audio khởi tạo bởi thao tác người chơi. Không chọn chiêu tay trong trận.
 
 Khắc vòng: Kim → Mộc → Thổ → Thủy → Hoả → Kim, cộng 25% sát thương khi đúng chiều; hiện KHẮC trên mục tiêu. VFX Canvas: kiếm xanh, lửa tím, quỷ hoả lam, trăng, huyết vụ, đá đất; số bay, rung/chớp chí mạng. Nội tại mở ở 3★, cường hóa 5★. Toàn bộ số liệu, nguyên tố, độ hiếm, cơ chế kỹ năng và biến thể chiến đấu là thiết kế game, không phải khẳng định cảnh giới truyện.
 
@@ -194,3 +194,9 @@ QA kiểm summon10/trừ1000, không tiêu âm, cap5, nội tại, localStorage 
 (a) Core11 đã commit và báo link thử, SHA f6bd2902c3474b709da79c1df0ad6afaf4859b96. (b) Phẩm chất/5 sao/triệu hồi đã commit. (c) Roster45+2 và nguồn đã tích hợp; ảnh/kiểm thử cuối còn tiếp tục. Các bản sửa giữ nguyên repo mới.
 
 Chưa có Firebase, đăng nhập, cloud save, chat thế giới, bảng xếp hạng, PvP; chưa thêm chương sau16, thẻ mới sau47, sự kiện hằng ngày/lịch máy chủ. Quà khai mở hiện là một lần. Không mô phỏng là tính năng online đã hoạt động.
+
+## 12. Bố cục hai phe và chuyển động thẻ
+
+Phe địch ở trên, phe ta ở dưới; mỗi bên tối đa6 thẻ trong khung điện thoại. Đòn đơn bay tới mục tiêu, chiêu cả sóng bay ra giữa, hỗ trợ bay tới đồng đội; trở về ô gốc sau đòn. Vệt sáng theo hệ, VFX và số sát thương tại mục tiêu, recoil lật nhẹ khi nhận hiệu ứng. Chặn tâm đích theo kích thước thẻ bay để không cắt ở mép arena. Thời gian toàn hành trình x1/x2/x3 lần lượt900/450/300ms. Không có nút kỹ năng trong trận.
+
+Kiểm browser bản sửa: fixture6v6 viewport390×844 lấy71 mẫu chuyển động,0 mẫu ra ngoài arena; desktop1366×633 lấy49 mẫu,0 ra ngoài. Quan sát đủ single/support/area và ba thời gian900/450/300ms bằng Web Animations API; ảnh chụp engine có hai phe. Fixture mở ải15 tạm trong bộ nhớ, đã khôi phục localStorage nguyên trạng sau test. Pages bản trước sửa clamp chạy QA390×844 PASS16ải/47tuyệt kỹ; clamp mới kiểm ở fixture, không coi là toàn bộ thử trên thiết bị cảm ứng thật. Hai ảnh ghép vòng2 vẫn chưa đạt mép tóc/cổ, chưa nhập game; đã báo PNG và soi200%, chờ xử lý nối bằng công cụ khác. Checkpoint41 chân dung giữ nguyên.
